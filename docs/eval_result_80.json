@@ -1,0 +1,222 @@
+[
+  {
+    "question": "退款需要几天到账？",
+    "keyword": "7个工作日",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，退款审核通过后，款项将在7个工作日内退回原支付账户。",
+    "sources": [
+      "refund_policy.md",
+      "faq.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "哪些商品不支持七天无理由退货？",
+    "keyword": "定制",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，定制类商品、已拆封的贴身衣物不支持七天无理由退货。",
+    "sources": [
+      "refund_policy.md",
+      "refund_policy.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "退款审核通过后退回哪里？",
+    "keyword": "原支付账户",
+    "hit": true,
+    "answer": "退款审核通过后，款项将在7个工作日内退回原支付账户。出处：[refund_policy.md]",
+    "sources": [
+      "refund_policy.md",
+      "faq.md",
+      "faq.md"
+    ]
+  },
+  {
+    "question": "非质量问题退货运费谁承担？",
+    "keyword": "买家",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，非质量问题退货运费由买家承担。",
+    "sources": [
+      "refund_policy.md",
+      "shipping.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "质量问题退货运费谁承担？",
+    "keyword": "商家",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，若商品存在质量问题，运费由商家承担。",
+    "sources": [
+      "refund_policy.md",
+      "shipping.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "现货商品多久发货？",
+    "keyword": "48小时",
+    "hit": true,
+    "answer": "根据[shipping.md]，现货商品一般在付款后48小时内发货。",
+    "sources": [
+      "shipping.md",
+      "refund_policy.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "预售商品发货时间看哪里？",
+    "keyword": "详情页",
+    "hit": true,
+    "answer": "根据[shipping.md]，预售商品发货时间以商品详情页标注为准。",
+    "sources": [
+      "shipping.md",
+      "faq.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "默认合作快递是什么？",
+    "keyword": "中通",
+    "hit": true,
+    "answer": "默认合作快递为中通和圆通。（出处：shipping.md）",
+    "sources": [
+      "shipping.md",
+      "shipping.md",
+      "faq.md"
+    ]
+  },
+  {
+    "question": "可以指定快递吗？",
+    "keyword": "暂不支持",
+    "hit": true,
+    "answer": "不可以指定快递。根据[shipping.md]，默认合作快递为中通和圆通，暂不支持指定快递。",
+    "sources": [
+      "shipping.md",
+      "shipping.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "偏远地区运费怎么算？",
+    "keyword": "额外加收",
+    "hit": true,
+    "answer": "根据[shipping.md]，偏远地区可能额外加收运费，具体以下单页面提示为准。",
+    "sources": [
+      "shipping.md",
+      "shipping.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "发票在哪里申请？",
+    "keyword": "订单详情页",
+    "hit": true,
+    "answer": "根据[faq.md]，订单完成后可在订单详情页申请电子发票。",
+    "sources": [
+      "faq.md",
+      "shipping.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "电子发票多久开具？",
+    "keyword": "3个工作日",
+    "hit": true,
+    "answer": "根据[faq.md]，电子发票一般在3个工作日内开具。",
+    "sources": [
+      "faq.md",
+      "shipping.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "同一订单能用几张满减券？",
+    "keyword": "一张",
+    "hit": true,
+    "answer": "根据[faq.md]，同一订单只能使用一张满减券。",
+    "sources": [
+      "faq.md",
+      "faq.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "优惠券过期可以补吗？",
+    "keyword": "不补",
+    "hit": true,
+    "answer": "根据[faq.md]，优惠券过期不补。",
+    "sources": [
+      "faq.md",
+      "faq.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "会员积分什么时候到账？",
+    "keyword": "确认收货",
+    "hit": true,
+    "answer": "根据[faq.md]，会员积分在确认收货后到账。",
+    "sources": [
+      "faq.md",
+      "faq.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "会员积分有什么用？",
+    "keyword": "抵扣",
+    "hit": true,
+    "answer": "根据[faq.md]，会员积分在确认收货后到账，可用于抵扣下次购物金额。",
+    "sources": [
+      "faq.md",
+      "faq.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "普通商品退货期限是多久？",
+    "keyword": "7天",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，普通商品支持签收后7天内无理由退货。",
+    "sources": [
+      "refund_policy.md",
+      "refund_policy.md",
+      "shipping.md"
+    ]
+  },
+  {
+    "question": "退款审核通过后多久退回？",
+    "keyword": "7个工作日",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，退款审核通过后，款项将在7个工作日内退回原支付账户。",
+    "sources": [
+      "refund_policy.md",
+      "faq.md",
+      "refund_policy.md"
+    ]
+  },
+  {
+    "question": "已拆封的贴身衣物能退吗？",
+    "keyword": "不支持",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，已拆封的贴身衣物不支持七天无理由退货。",
+    "sources": [
+      "refund_policy.md",
+      "refund_policy.md",
+      "faq.md"
+    ]
+  },
+  {
+    "question": "商品有质量问题运费怎么处理？",
+    "keyword": "商家",
+    "hit": true,
+    "answer": "根据[refund_policy.md]，若商品存在质量问题，运费由商家承担。",
+    "sources": [
+      "refund_policy.md",
+      "shipping.md",
+      "faq.md"
+    ]
+  }
+]
