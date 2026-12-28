@@ -81,3 +81,16 @@
 - Windows 下虚拟环境必须检查 `pyvenv.cfg`，避免基于 Anaconda 创建造成原生 DLL 冲突。
 - 静默崩溃可用 `python -X faulthandler` 快速抓调用栈。
 - 显式指定 EmbeddingFunction 比依赖库默认路径更可控。
+
+## 2026-12-27 第13—14天：本机未安装 Docker Desktop
+
+### 现象
+执行 `docker --version`、`docker compose version` 提示命令不存在。
+
+### 处理
+- 先完成 `Dockerfile`、`.dockerignore`、`docker-compose.yml` 配置并提交，保留容器化方案；
+- 本地已通过 `uvicorn` 启动并验证 `/health`、`/query` 接口正常；
+- Docker 实际构建待安装 Docker Desktop（需 WSL2）后进行，不作为当前项目主链路阻塞项。
+
+### 复盘
+工程配置可以与本地运行解耦：先保证服务在本地可运行，再补齐容器化文件；环境安装耗时较长时优先推进核心功能。
