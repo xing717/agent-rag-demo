@@ -1,0 +1,4 @@
+{"query": "退款几天到账", "tool": "search_kb", "args": {"query": "退款几天到账"}, "latency": 1.44, "success": true, "answer": "根据[refund_policy.md]，退款审核通过后，款项将在7个工作日内退回原支付账户。"}
+{"query": "查一下订单1001", "tool": "get_order_status", "args": {"order_id": "1001"}, "latency": 0.48, "success": true, "answer": "{'status': '已发货', 'eta': '2天'}"}
+{"query": "查一下订单9999", "tool": "get_order_status", "args": {"order_id": "9999"}, "latency": 0.5, "success": true, "answer": "{'error': '订单不存在'}"}
+{"query": "你好", "tool": "none", "args": {}, "latency": 0.44, "success": true, "answer": "你好"}
